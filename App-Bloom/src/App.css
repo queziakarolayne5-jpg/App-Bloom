@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* FUNDO DO APP */
+.app-bg {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #e0f2fe, #ffffff, #eff6ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* CONTAINER PRINCIPAL (tipo celular) */
+.phone-shell {
+  width: 100%;
+  max-width: 400px;
+  background: #dff2fd;
+  border-radius: 32px;
+  padding: 20px;
+}
+
+/* TOPO */
+.home-top {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin-bottom: 18px;
+}
+
+.home-text {
+  flex: 1;
+}
+
+.hello-text {
+  font-size: 26px;
+  color: #7fb6d3;
+  font-weight: 700;
+}
+
+.sub-hello {
+  font-size: 14px;
+  color: #5b7c8f;
+  margin-top: 4px;
+}
+
+/* CARD DE BOAS-VINDAS */
+.welcome-card {
+  background: #fff4e6;
+  border-radius: 22px;
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+.welcome-card h2 {
+  font-size: 18px;
+  color: #1e293b;
+}
+
+/* GRID */
+.home-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+/* CARDS */
+.feature-card {
+  background: white;
+  border-radius: 22px;
+  padding: 18px 12px;
+  min-height: 120px;
+  border: none;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+}
+
+/* ÍCONES */
+.feature-icon {
+  width: 54px;
+  height: 54px;
+  background: #b9e4f7;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.feature-icon svg {
+  font-size: 26px;
+  color: #5fa8d3;
+}
+
+/* TEXTO DOS CARDS */
+.feature-card span {
+  font-size: 14px;
+  color: #1e293b;
+  text-align: center;
+}
+
+/* FRASE */
+.quote-box {
+  background: white;
+  padding: 14px;
+  border-radius: 18px;
+  font-size: 13px;
+  color: #5b7c8f;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* NAVBAR */
+.bottom-nav {
+  background: white;
+  border-radius: 24px;
+  padding: 12px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #8ea5b7;
+  font-size: 20px;
+  position: relative;
+}
+
+/* BOTÃO CENTRAL */
+.nav-center {
+  position: absolute;
+  left: 50%;
+  top: -20px;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 60px;
+  background: #8fd7f6;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-center svg {
+  font-size: 26px;
+  color: white;
+}
+
+/* SAIR */
+.back-btn {
+  margin-top: 10px;
+  text-align: center;
+  width: 100%;
+  background: none;
+  border: none;
+  color: #5b7c8f;
+  cursor: pointer;
+}
